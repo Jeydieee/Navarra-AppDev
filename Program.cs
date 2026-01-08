@@ -11,7 +11,7 @@ namespace SimpleATM
             bool isRunning = true;
 
             Console.WriteLine("Welcome. We are at your service.");
-            Console.WriteLine("Your Trusted Banking Partner");
+            Console.WriteLine("Your #1 Trusted Banking Partner!");
             Console.WriteLine("--------------------------------");
 
             while (isRunning)
