@@ -12,7 +12,7 @@ namespace SimpleATM
 
             Console.WriteLine("Welcome. We are at your service.");
             Console.WriteLine("Your Trusted Banking Partner");
-            Console.WriteLine("--------------------------------");
+
 
             while (isRunning)
             {
